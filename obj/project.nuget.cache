@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Gt/7Y8aRBTI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\svar0\\OneDrive\\Desktop\\CGAME\\CGAME.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\svar0\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
